@@ -6,4 +6,4 @@ Rock Paper Scissor
 
 Task 2
 
-https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICPs/ICP3/Documents/task2.PNG
+![](https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICPs/ICP3/Documents/task2.PNG)
