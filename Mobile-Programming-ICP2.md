@@ -4,16 +4,15 @@
 
 ### Order Screen:
 
-![](https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/MobileProgramming/ICP2_2/Documents/1.png)
-
+<img src="https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/MobileProgramming/ICP2_2/Documents/1.png" width="300">
 ### Summary Screen:
 
-![](https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/MobileProgramming/ICP2_2/Documents/1.png)
+<img src="https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/MobileProgramming/ICP2_2/Documents/2.png" width="300">
 
 ### Order:
 
-![](https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/MobileProgramming/ICP2_2/Documents/1.png)
+<img src="https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/MobileProgramming/ICP2_2/Documents/3.png" width="300">
 
 ### E-mail Screen:
 
-![](https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/MobileProgramming/ICP2_2/Documents/1.png)
+<img src="https://github.com/Hiresh12/Web-and-Mobile-Programming/blob/master/MobileProgramming/ICP2_2/Documents/4.png" width="300">
